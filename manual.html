@@ -8,11 +8,15 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500&family=Noto+Sans+JP:wght@400;700&display=swap">
 <style>body{margin:0;background:#060a07;color:#e6f2ea;font-family:'Noto Sans JP',sans-serif;line-height:1.9}
 main{max-width:860px;margin:0 auto;padding:48px 20px 96px}
-h1,h2{font-family:'M PLUS Rounded 1c',sans-serif;color:#7dff9a;font-weight:500;line-height:1.5}
-h1{font-size:clamp(28px,6vw,40px);margin:12px 0 8px}h2{font-size:clamp(21px,4.5vw,26px);margin:0 0 8px}
+h1,h2,h3{font-family:'M PLUS Rounded 1c',sans-serif;color:#7dff9a;font-weight:500;line-height:1.5}
+h1{font-size:clamp(28px,6vw,40px);margin:12px 0 8px}h3{font-size:clamp(21px,4.5vw,26px);margin:0 0 8px}
 a{color:#7dff9a}
 .top{display:inline-flex;min-height:44px;align-items:center}
-.toc{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 28px}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0 8px}
+.modes a{display:flex;align-items:center;justify-content:center;min-height:56px;padding:0 12px;border:1px solid #7dff9a;border-radius:12px;text-decoration:none;font-family:'M PLUS Rounded 1c',sans-serif;font-size:17px;text-align:center}
+.part{margin:40px 0 0;scroll-margin-top:16px}
+.part-h{font-size:clamp(25px,5.5vw,32px);margin:0 0 4px;padding-top:20px;border-top:2px solid #2f6b3a}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px}
 .toc a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid #2f6b3a;border-radius:999px;text-decoration:none;font-size:14px}
 .card{background:#0d140f;border:1px solid #1f3a24;border-radius:14px;padding:22px 24px;margin:0 0 18px;scroll-margin-top:16px}
 .card p{margin:0 0 10px}
@@ -27,16 +31,23 @@ dd{margin:0}
 <main>
 <a class="top" href="index.html">← いつでもチャーコAR トップへ</a>
 <h1>いつでもチャーコARの使い方</h1>
-<p>首の操作、話しかけ方、スマホからの操作を、1か所にまとめました。アプリの設定の「いつでもチャーコARの使い方」と同じ内容です。</p>
-<nav class="toc" aria-label="もくじ">
+<p>SABERAをかけて使う時と、スマホだけで使う時に分けて、1か所にまとめました。アプリの設定の「いつでもチャーコARの使い方」と同じ内容です。</p>
+<nav class="modes" aria-label="使い方を選ぶ">
+<a href="#sabera">SABERAを使う</a>
+<a href="#phone-only">スマホだけで使う</a>
+</nav>
+<section class="part" id="sabera">
+<h2 class="part-h">SABERAを使う</h2>
+<p>SABERAをかけて、首の動きと声で使う時の使い方です。</p>
+<nav class="toc" aria-label="SABERAを使うのもくじ">
 <a href="#head">首の操作 早見表</a>
-<a href="#talk">話しかけられること</a>
-<a href="#play">遊ぶ・読む</a>
+<a href="#talk">首と声で頼めること</a>
+<a href="#play">グラスで遊ぶ・読む</a>
 <a href="#buttons">スマホからグラスを操作（4つのボタン）</a>
 <a href="#trouble">うまく動かない時</a>
 </nav>
 <section class="card" id="head">
-<h2>首の操作 早見表</h2>
+<h3>首の操作 早見表</h3>
 <p>SABERAをかけて、ホームが出ている時の動きです。</p>
 <dl>
 <div class="row"><dt>右にかしげる</dt><dd>チャーコと話す</dd></div>
@@ -49,7 +60,7 @@ dd{margin:0}
 <p class="note">首の操作は、980円で解放すると使えます</p>
 </section>
 <section class="card" id="talk">
-<h2>話しかけられること</h2>
+<h3>首と声で頼めること</h3>
 <p>グラスでは右にかしげて、スマホではホームの「チャーコと話す」で話しかけます。天気・タイマー・買い物などの決まった頼みは、話せる回数に数えません。</p>
 <dl>
 <div class="row"><dt>「今日の天気は？」「週間天気」「1時間ごとの天気」</dt><dd>天気を出す</dd></div>
@@ -70,8 +81,8 @@ dd{margin:0}
 <p class="note">会話のマイクは、SABERAかスマホかを選べます（設定の「マイク」→「会話モード」）</p>
 </section>
 <section class="card" id="play">
-<h2>遊ぶ・読む</h2>
-<p>グラスでは、声で「冒険しよう」「クイズしよう」と言っても始められます。スマホでは、ホームのタイルから開いて、ボタンで進めます。</p>
+<h3>グラスで遊ぶ・読む</h3>
+<p>声で「冒険しよう」「クイズしよう」と言っても始められます。スマホのホームのタイルからも開けます。</p>
 <dl>
 <div class="row"><dt>チャーコの大冒険（「冒険しよう」）</dt><dd>右にかしげると「はい」、左で「いいえ」。2回うなずくとやめる</dd></div>
 <div class="row"><dt>都市伝説クイズ（「クイズしよう」「図鑑見せて」）</dt><dd>左右にかしげて、2つの答えから選ぶ。2回うなずくとやめる</dd></div>
@@ -80,7 +91,7 @@ dd{margin:0}
 </dl>
 </section>
 <section class="card" id="buttons">
-<h2>スマホからグラスを操作（4つのボタン）</h2>
+<h3>スマホからグラスを操作（4つのボタン）</h3>
 <p>SABERAとつないでいる時、スマホのホームのチャーコのカードに4つのボタンが出ます。声を出しにくい時や騒がしい場所でも、スマホから操作できます。</p>
 <p class="row">・「ホームを出す」：グラスにホーム（時計・天気・次の予定・チャーコのひとこと）を出します。</p>
 <p class="row">・「画面を消す」：グラスの表示を消して、真っ暗にします（テレプロンプトなどを開いている時は消しません）。</p>
@@ -88,13 +99,84 @@ dd{margin:0}
 <p class="row">・「グラスリセット」：グラスの表示が固まった時に、つなぎ直して画面をまっさらにし、ホームを出し直します。</p>
 </section>
 <section class="card" id="trouble">
-<h2>うまく動かない時</h2>
+<h3>うまく動かない時</h3>
 <dl>
 <div class="row"><dt>右にかしげても話せない</dt><dd>AIのキーが入っているか確かめてね（設定の「セットアップ」→「AIのキー」）。会話は、グラスにホームが出ている時だけ始まります。録音中も始まりません</dd></div>
 <div class="row"><dt>2回うなずいてもホームが出ない</dt><dd>歩いている時は、歩く揺れと間違えないように使いません。2回うなずいて出たホームを、すぐ左かしげで消すことが続くと、30分お休みします（スマホのホームの「再開」で戻せます）。「首操作一時停止」の間も動きません</dd></div>
 <div class="row"><dt>グラスの画面が消えた</dt><dd>グラスを置いたまま1分たつと、画面を消します。かけ直して2回うなずくと、ホームが出ます</dd></div>
 <div class="row"><dt>グラスの表示がおかしい・つながらない</dt><dd>よくある質問の「グラスの表示がおかしい・つながらない時は？」を見てね</dd></div>
 </dl>
+</section>
+</section>
+<section class="part" id="phone-only">
+<h2 class="part-h">スマホだけで使う</h2>
+<p>SABERAがなくても、スマホだけで使う時の使い方です。アプリでは、設定の「SABERAの使い方」で切り替えられます。</p>
+<nav class="toc" aria-label="スマホだけで使うのもくじ">
+<a href="#p-chat">チャーコと話す（マイクか文字）</a>
+<a href="#p-talk">話しかけられること</a>
+<a href="#p-tiles">タイルから開く機能</a>
+<a href="#p-play">ボタンで遊ぶ</a>
+<a href="#p-trouble">うまく動かない時</a>
+</nav>
+<section class="card" id="p-chat">
+<h3>チャーコと話す（マイクか文字）</h3>
+<p>ホームの「チャーコと話す」を開いて、マイクか文字で話しかけます。</p>
+<dl>
+<div class="row"><dt>マイクのボタン</dt><dd>押すと「聞いてるよ…話してね」と出るので、そのまま話す</dd></div>
+<div class="row"><dt>「チャーコに話しかける」の欄</dt><dd>文字を書いて「送る」を押す</dd></div>
+<div class="row"><dt>入力欄の上のボタン</dt><dd>「今日の天気」などのよく使う頼みを、押すだけで送る</dd></div>
+<div class="row"><dt>ホームのチャーコをタップ</dt><dd>ひとこと話す</dd></div>
+</dl>
+</section>
+<section class="card" id="p-talk">
+<h3>話しかけられること</h3>
+<p>「チャーコと話す」で、こんなふうに話しかけられます。天気・タイマー・買い物などの決まった頼みは、話せる回数に数えません。</p>
+<dl>
+<div class="row"><dt>「今日の天気は？」「週間天気」「1時間ごとの天気」</dt><dd>天気を出す</dd></div>
+<div class="row"><dt>「お出かけ先の天気は？」</dt><dd>スマホで決めたお出かけ先の天気を出す</dd></div>
+<div class="row"><dt>「天気の地点に京都を追加」「京都を消して」</dt><dd>天気の地点を変える（確かめてから）</dd></div>
+<div class="row"><dt>「タイマー3分」「30秒計って」「あと何分？」「タイマー止めて」</dt><dd>タイマー</dd></div>
+<div class="row"><dt>「卵が切れた」「牛乳と卵を買い物リストに入れて」「買い物リスト見せて」</dt><dd>買い物リスト</dd></div>
+<div class="row"><dt>「見積もりを作らなきゃ」「やることは？」</dt><dd>やること（入れたばかりなら「取り消して」で戻せます）</dd></div>
+<div class="row"><dt>「今日の予定は？」「明日の予定」</dt><dd>カレンダーの予定を出す</dd></div>
+<div class="row"><dt>「明日10時に歯医者を入れて」</dt><dd>確かめてから、カレンダーに入れる</dd></div>
+<div class="row"><dt>「メモ、明日の持ち物は水着」「メモ見せて」「長いメモ」</dt><dd>メモを残す・見る</dd></div>
+<div class="row"><dt>「警報は？」「台風来てる？」「最近の地震は？」</dt><dd>警報・注意報、台風、地震の情報を出す</dd></div>
+<div class="row"><dt>「今日の占い」「今日の運勢は？」</dt><dd>チャーコの天体占い</dd></div>
+<div class="row"><dt>「〇〇のことは忘れて」</dt><dd>チャーコの記憶から消す（確かめてから）</dd></div>
+<div class="row"><dt>「あと何回話せる？」</dt><dd>今日あと何回話せるかを答える</dd></div>
+<div class="row"><dt>「疲れたー」「おすすめの本ある？」</dt><dd>おしゃべりや相談</dd></div>
+</dl>
+</section>
+<section class="card" id="p-tiles">
+<h3>タイルから開く機能</h3>
+<p>ホームの下のタイルから開きます。タイルは長押しで並べ替えられます。</p>
+<dl>
+<div class="row"><dt>天気</dt><dd>今日の天気・週間天気・1時間ごとの天気</dd></div>
+<div class="row"><dt>防災</dt><dd>警報・注意報、台風、地震の情報</dd></div>
+<div class="row"><dt>買い物・やること</dt><dd>リストに入れる・見る。「声で入れる」で話して入れられます</dd></div>
+<div class="row"><dt>メモ</dt><dd>メモを残す・見る</dd></div>
+<div class="row"><dt>タイマー</dt><dd>時間を計る</dd></div>
+<div class="row"><dt>チャーコ新聞・チャーコNEWS</dt><dd>スマホで読む</dd></div>
+<div class="row"><dt>探検ナビ</dt><dd>近くの場所まで、スマホの矢印と距離で案内する</dd></div>
+</dl>
+</section>
+<section class="card" id="p-play">
+<h3>ボタンで遊ぶ</h3>
+<p>ホームのタイルから開いて、ボタンで進めます。</p>
+<dl>
+<div class="row"><dt>チャーコの大冒険</dt><dd>「はい」「いいえ」のボタンで進める</dd></div>
+<div class="row"><dt>都市伝説クイズ</dt><dd>2つの答えのボタンから選ぶ</dd></div>
+</dl>
+</section>
+<section class="card" id="p-trouble">
+<h3>うまく動かない時</h3>
+<dl>
+<div class="row"><dt>「チャーコと話す」で話せない</dt><dd>AIのキーが入っているか確かめてね（設定の「セットアップ」→「AIのキー」）。キーがない時も、天気・買い物・やること・予定・タイマーなどの決まった頼みには答えます</dd></div>
+<div class="row"><dt>今日はもう話せないと言われた</dt><dd>AIと話せる回数を使い切りました。天気や買い物などの決まった頼みは、まだ使えます（980円で解放すると、回数なしで話せます）</dd></div>
+<div class="row"><dt>SABERAを買った</dt><dd>設定の「SABERAの使い方」で「SABERAを使う」に切り替えて、つなぐだけで使えます</dd></div>
+</dl>
+</section>
 </section>
 <p class="muted">SABERA 本体の使い方は <a href="https://sabera.glass/pages/user-manual">ユーザーマニュアル</a>、安全上の注意は <a href="https://sabera.glass/pages/safety-notice">安全上のご注意</a>（どちらも株式会社jig.jp）をご覧ください。</p>
 <p><a class="top" href="index.html">← いつでもチャーコAR トップへ</a></p>
