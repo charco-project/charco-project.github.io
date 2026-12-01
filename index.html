@@ -140,6 +140,8 @@ a{color:#7dff9a}a:hover{color:#b8ffc8}
 <a class="tile" href="#f-daily"><b>買い物・やること</b><span>思いついた瞬間にリストへ</span></a>
 <a class="tile" href="#f-daily"><b>メモ</b><span>書いて、探して、共有</span></a>
 <a class="tile" href="#f-daily"><b>タイマー</b><span>料理や休けいに</span></a>
+<a class="tile" href="#f-widget"><b>ホーム画面のウィジェット</b><span>アプリのボタンと天気を、ホーム画面に</span></a>
+<a class="tile" href="#f-video"><b>チャーコの動画</b><span>本編もショートも、アプリから</span></a>
 </div>
 <p class="cat">もしものとき</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px">
@@ -147,7 +149,7 @@ a{color:#7dff9a}a:hover{color:#b8ffc8}
 </div>
 <p class="cat">話す・知る</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px">
-<a class="tile" href="#f-talk"><b>チャーコと話す</b><span>疑問も相談も、おしゃべりも</span></a>
+<a class="tile" href="#f-talk"><b>チャーコと話す</b><span>短いおしゃべりと、声での頼みごと</span></a>
 <a class="tile" href="#f-talk"><b>チャーコ新聞・NEWS</b><span>毎日のニュースを、ひとこと付きで</span></a>
 </div>
 <p class="cat">しゃべる・記録する</p>
@@ -224,7 +226,7 @@ a{color:#7dff9a}a:hover{color:#b8ffc8}
 <div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
 <div style="flex: 999 1 480px; min-width: 0; display: grid; gap: 14px">
 <div class="card" style="border-color: #1d3a4a"><h3 class="h3" style="color: #8fdcff">テレプロンプト｜原稿を覚えなくても、前を向いて話せる</h3><p class="p" style="margin: 0">スピーチ、プレゼン、動画撮影に。スマートグラス『SABERA』に原稿を表示できるので、手元の紙やスマホに何度も目を落とす必要がありません。話す声に合わせて、原稿が自動で進みます。伝えたいことに集中しながら、自然な姿勢で話せます。</p></div>
-<div class="card" style="border-color: #1d3a4a"><h3 class="h3" style="color: #8fdcff">ボイスレコーダー｜録るだけで、あとは AI におまかせ。</h3><p class="p">会議も講義も、スマホを置いて録音するだけ。終わったら、文字起こしと「決まったこと・やること」まで入った要約メモを作ります。録音の長さに決まりはなく、スマホの容量の分だけ録れます。文字にした音声は、終わるとすぐ Google から消します。</p><p class="muted">※文字起こし・要約には、無料で取れる Gemini のキーを使います。無料のキーだと、送った内容が Google のサービス改善に使われ、人が読むこともあります。大事な会議や個人の情報は送らないでね（秘密の話は「録音だけ」で残せます）。</p></div>
+<div class="card" style="border-color: #1d3a4a"><h3 class="h3" style="color: #8fdcff">ボイスレコーダー｜録るだけで、あとは AI におまかせ。</h3><p class="p">会議も講義も、スマホを置いて録音するだけ。終わったら、文字起こしと「決まったこと・やること」まで入った要約メモを作ります。できた要約は「共有」で、メールやメッセージにそのまま送れます。録音の長さに決まりはなく、スマホの容量の分だけ録れます。文字にした音声は、終わるとすぐ Google から消します。</p><p class="muted">※文字起こし・要約には、無料で取れる Gemini のキーを使います。無料のキーだと、送った内容が Google のサービス改善に使われ、人が読むこともあります。大事な会議や個人の情報は送らないでね（秘密の話は「録音だけ」で残せます）。</p></div>
 <img class="glass g75" src="assets/g_tele.png" alt="グラスのテレプロンプト（音声スクロール）">
 </div>
 <img class="phone" src="assets/p_voice.jpg" alt="ボイスレコーダー画面" style="flex: 1 1 220px; margin: 0 auto">
@@ -265,9 +267,11 @@ a{color:#7dff9a}a:hover{color:#b8ffc8}
 <div id="f-weather" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; margin-top: 12px">
 <div style="flex: 999 1 480px; min-width: 0; display: grid; gap: 14px">
 <div class="card"><span class="tag both">スマホでもグラスでも</span><h3 class="h3">天気｜今日の服装まで教えてくれる</h3><p class="p" style="margin: 0">自宅のまわり、勤務先、お出かけ先。3か所の天気を、いっぺんにチェックできます。週間予報や3時間ごとの天気も。「今日は長袖にカーディガンがおすすめ」など、服装のひとことも添えてくれます。朝のお出かけ準備が、ちょっと楽になります。</p></div>
-<div class="card" id="f-daily"><span class="tag both">スマホでもグラスでも</span><h3 class="h3">予定｜次に何があるか、ひと目でわかる</h3><p class="p" style="margin: 0">今日の次の予定も、明日の予定も、さっと確認。スマホのカレンダーの予定を、そのまま出します。「明日10時に歯医者」と頼めば、確かめてからカレンダーに入れてくれます。スマートグラス『SABERA』につなげば、スマホを取り出さなくてもグラスに表示できます。忙しいときも、大切な予定を忘れず、確認しやすくなります。</p></div>
+<div class="card" id="f-daily"><span class="tag both">スマホでもグラスでも</span><h3 class="h3">予定｜次に何があるか、ひと目でわかる</h3><p class="p" style="margin: 0">今日の次の予定も、明日の予定も、さっと確認。スマホのカレンダーの予定を、そのまま出します。「明日10時に歯医者」と頼めば、確かめてからカレンダーに入れてくれます。スマートグラス『SABERA』につなげば、スマホを取り出さなくてもグラスに表示できます。予定の10分前には、日付と時刻つきでスマホにお知らせ（例：「12/1(火) 14:02〜 打ち合わせ（あと6分）」）。忙しいときも、大切な予定を忘れず、確認しやすくなります。</p></div>
 <div class="card"><span class="tag both">スマホでもグラスでも</span><h3 class="h3">買い物・やること｜思いついた瞬間にメモ</h3><p class="p" style="margin: 0">「あ、牛乳を買わなきゃ！」そんなときに、すぐ登録。買い忘れや、やり忘れを減らすお手伝いをします。ちょっとした用事も、まとめて管理できます。</p></div>
 <div class="card"><span class="tag both">スマホでもグラスでも</span><h3 class="h3">メモ｜ひらめきを逃さない</h3><p class="p" style="margin: 0">思いついたアイデアや忘れたくないことを、さっと記録。あとから検索で探したり、誰かと共有したりできます。書いた文章をテレプロンプトに送れば、スピーチや動画撮影の原稿としても活躍します。</p></div>
+<div class="card" id="f-video"><span class="tag both">スマホで</span><h3 class="h3">チャーコの動画｜本編もショートも、アプリから</h3><p class="p" style="margin: 0">YouTube「チャーコプロジェクト」の本編とショートを、アプリの一覧から選べます。押すと YouTube で開きます。新しい動画が出たら、スマホにお知らせ（いらない時はオフにできます）。</p></div>
+<div class="card" id="f-widget"><span class="tag both">スマホで</span><h3 class="h3">ホーム画面のウィジェット｜アプリを開かなくても、ひと目で</h3><p class="p" style="margin: 0">スマホのホーム画面に「チャーコ」と「天気」を置けます。「チャーコ」は、アプリのホームと同じ順番のボタンから、使いたい機能をすぐ開けます。「天気」は、いつもの地点とお出かけ先の週間天気と服装のひとこと。どちらも「▸」で次のページ・次の地点に切り替わります。色はアプリの「画面の色」と同じです。</p><p class="muted" style="margin-top: 6px">「▸」での切り替えは、980円で解放すると使えます。</p></div>
 <div class="card"><span class="tag both">スマホでもグラスでも</span><h3 class="h3">タイマー｜日常の小さな時間管理に</h3><p class="p" style="margin: 0">料理の加熱時間、カップ麺、運動、勉強、仕事の合間の休憩にも。ちょっと時間を計りたいとき、気軽に使える便利な機能です。</p></div>
 </div>
 <div style="flex: 1 1 280px; display: grid; gap: 16px; justify-items: center">
@@ -277,7 +281,7 @@ a{color:#7dff9a}a:hover{color:#b8ffc8}
 </div>
 <div id="f-talk" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center; margin-top: 40px">
 <div style="flex: 999 1 480px; min-width: 0; display: grid; gap: 14px">
-<div class="card"><span class="tag both">スマホでもグラスでも</span><h3 class="h3">チャーコと話す｜ちょっとした疑問から、何気ないおしゃべりまで</h3><p class="p" style="margin: 0">知りたいことを聞いたり、アイデアを相談したり、ただおしゃべりを楽しんだり。いつでも気軽にチャーコに話しかけてください。声でも文字でも話せます。SABERAにつなげば、答えをグラスでも確認できます。</p></div>
+<div class="card"><span class="tag both">スマホでもグラスでも</span><h3 class="h3">チャーコと話す｜短いおしゃべりと、声での頼みごと</h3><p class="p" style="margin: 0">得意なのは、短いおしゃべりと、買い物・やること・予定・タイマー・天気・ニュースを声で頼むことです。「牛乳を買い物リストに」「明日10時に歯医者」「タイマー3分」と話しかけるだけ。声でも文字でも話せます。SABERAにつなげば、答えをグラスでも確認できます。</p><p class="muted" style="margin-top: 6px">乗り換え案内、ネットでの検索、長い文章を作ることはできません。</p></div>
 <div class="card"><span class="tag both">スマホでもグラスでも</span><h3 class="h3">チャーコ新聞・チャーコNEWS｜ニュースを、もっと身近に</h3><p class="p" style="margin: 0">毎日の出来事をチェック。チャーコのひとことが添えられているので、ニュースを読む時間にもちょっとした楽しさが生まれます。気になる話題や、みんなが話している話題を見つけるきっかけにも。ニュースは、設定で足したニュースサイトの RSS（配信元）から届きます。</p></div>
 </div>
 <img class="phone" src="assets/p_talk.jpg" alt="チャーコと話す画面" style="flex: 1 1 200px; margin: 0 auto">
@@ -285,7 +289,7 @@ a{color:#7dff9a}a:hover{color:#b8ffc8}
 <div id="f-play" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center; margin-top: 40px">
 <div style="flex: 999 1 480px; min-width: 0; display: grid; gap: 14px">
 <div class="card"><span class="tag both">スマホでもグラスでも</span><h3 class="h3">都市伝説クイズ｜知っているつもりが、意外と難しい！？</h3><p class="p" style="margin: 0">世界の謎や不思議な伝説に、2択クイズで挑戦！初級・中級・上級の3段階で、気軽に楽しめます。伝説図鑑を埋めたり、称号を集めたり。遊ぶほど、不思議な世界への興味が広がります。</p></div>
-<div class="card"><span class="tag both">スマホでもグラスでも</span><h3 class="h3">探検ナビ｜いつもの街にも、知らない物語がある</h3><p class="p" style="margin: 0">近くの神社やお寺、言い伝えの残る場所を探せます。何気なく通っていた道の先に、思いがけない歴史や不思議な伝承が見つかるかも。休日のお出かけや、ちょっとした寄り道にもおすすめです。</p><p class="muted" style="margin-top: 6px">場所の情報は Wikipedia をもとにしています。</p></div>
+<div class="card"><span class="tag both">スマホでもグラスでも</span><h3 class="h3">探検ナビ｜いつもの街にも、知らない物語がある</h3><p class="p" style="margin: 0">近くの神社やお寺、言い伝えの残る場所を探せます。何気なく通っていた道の先に、思いがけない歴史や不思議な伝承が見つかるかも。休日のお出かけや、ちょっとした寄り道にもおすすめです。</p><p class="muted" style="margin-top: 6px">場所の情報は Wikipedia をもとにしています。画面の確認は、立ち止まって安全な場所で。</p></div>
 </div>
 <img class="phone" src="assets/p_navi.jpg" alt="探検ナビ画面" style="flex: 1 1 200px; margin: 0 auto">
 </div>
@@ -304,7 +308,8 @@ a{color:#7dff9a}a:hover{color:#b8ffc8}
 <div style="display: flex; flex-direction: column; gap: 22px">
 <div>
 <p class="cat" style="margin: 0 0 6px; color: #7dff9a">■ スマホはポケットのまま</p>
-<p class="p" style="margin: 0">2回うなずけば、ホームが目の前に。<br>右に首をかしげて話しかければ、天気もタイマーも、買い物リストも予定も、チャーコにおまかせ。<br>両手がふさがっている時も、料理中も、歩いている時も。</p>
+<p class="p" style="margin: 0">2回うなずけば、ホームが目の前に。<br>右に首をかしげて話しかければ、天気もタイマーも、買い物リストも予定も、チャーコにおまかせ。<br>両手がふさがっている時も、料理中も。</p>
+<p class="muted" style="margin-top: 6px">※画面の確認は、立ち止まって安全な場所で。</p>
 </div>
 <div id="f-buttons" style="border-top: 1px solid #1f3a24; padding-top: 20px; scroll-margin-top: 16px">
 <p class="cat" style="margin: 0 0 6px; color: #7dff9a">■ 声を出せない時や騒がしい場所では、スマホで</p>
@@ -419,7 +424,8 @@ a{color:#7dff9a}a:hover{color:#b8ffc8}
 <p class="li">・今日の月とテーマ（天体占い）</p>
 <p class="li">・チャーコとのおしゃべり（1日3回）</p>
 <p class="li">・都市伝説クイズ（1日3問）、大冒険（第1話まで）</p>
-<p class="li" style="margin: 0">・チャーコ新聞（見出しまで）、探検ナビ（近くの場所の一覧まで）</p>
+<p class="li">・チャーコ新聞（見出しまで）、探検ナビ（近くの場所の一覧まで）</p>
+<p class="li" style="margin: 0">・チャーコの動画（本編・ショート）、ホーム画面のウィジェット（1ページ目・1つめの地点）</p>
 </div>
 <div class="card" style="border: 2px solid #7dff9a">
 <h3 class="h3">980円（税込・買い切り）で解放</h3>
@@ -428,7 +434,8 @@ a{color:#7dff9a}a:hover{color:#b8ffc8}
 <p class="li">・天体占いの星読み、運勢、ラッキーカラー・アイテム</p>
 <p class="li">・ボイスレコーダー、メモ、テレプロンプト、タイマー</p>
 <p class="li">・おしゃべりが回数の制限なしに。チャーコNEWS、新聞の要約</p>
-<p class="li" style="margin: 0">・クイズは毎日レベルごとに新しい10問。大冒険のつづき。探検ナビの言い伝えと探検図鑑</p>
+<p class="li">・クイズは毎日レベルごとに新しい10問。大冒険のつづき。探検ナビの言い伝えと探検図鑑</p>
+<p class="li" style="margin: 0">・ウィジェットの「▸」での切り替え（全ページ・全部の地点）</p>
 </div>
 </div>
 <p class="p" style="margin-top: 20px"><b style="color: #7dff9a">はじめて開いた日から3日間は、お試しで全部の機能が使えます。</b>4日目からは、無料の機能はそのまま使えて、ほかの機能は980円で解放すると使えます。お試しの残りの日数は、アプリの設定の「解放」で見られます。</p>
@@ -447,12 +454,14 @@ a{color:#7dff9a}a:hover{color:#b8ffc8}
 <div class="card"><h3 class="h3">Q. 「もう1回言って」が続く時は？</h3><p class="li">声は届いているのに文字にならない時は、スマホの中の聞き取り（音声認識）の調子が悪くなっていることがあります。</p><p class="li" style="margin: 0">チャーコがグラスに「聞き取りの調子が悪いみたい。スマホを再起動すると直ることがあるよ」と出したら、スマホを再起動してみてください。</p></div>
 <div class="card"><h3 class="h3">Q. グラスの表示は、スマホからも操作できますか？</h3><p class="li">はい。SABERAとつないでいる時（980円の解放のあと）、スマホのホームのチャーコのカードに4つのボタンが出ます。</p><p class="li">・「ホームを出す」：グラスにホーム（時計・天気・次の予定・チャーコのひとこと）を出します。</p><p class="li">・「画面を消す」：グラスの表示を消して、真っ暗にします（テレプロンプトなどを開いている時は消しません）。</p><p class="li">・「首操作一時停止」：首をかしげる・うなずく操作を止めます。人と話す時など、首の動きで画面が変わってほしくない時に。もう一度押す（「首操作を再開」）と元に戻ります。</p><p class="li">・「グラスリセット」：グラスの表示が固まった時に、つなぎ直して画面をまっさらにし、ホームを出し直します。それでも直らない時は、設定の「グラスを再起動」で、グラス本体を再起動できます。</p></div>
 <div class="card"><h3 class="h3">Q. 対応している機種は？</h3><p class="p" style="margin: 0">Android版です。Android 12 以上のスマホで使えます。ASSIST は Android 13 以上が必要です。iPhone には対応していません。表示は日本語のみ、天気・防災は日本国内の情報です。</p></div>
-<div class="card"><h3 class="h3">Q. 「AIのキー」って何ですか？お金はかかりますか？</h3><p class="p" style="margin: 0">チャーコと話すために使う、Googleの無料のAI（Gemini）の鍵です。Googleアカウントがあれば無料で取れます。支払いの設定をしない限り、料金はかかりません。無料のキーだと、送った内容が Google のサービス改善に使われ、人が読むこともあります。大事な会議や個人の情報は送らないでね。</p></div>
+<div class="card"><h3 class="h3">Q. チャーコと話すで、何ができますか？</h3><p class="p" style="margin: 0">得意なのは、短いおしゃべりと、買い物・やること・予定・タイマー・天気・ニュースを声で頼むことです。</p><p class="p" style="margin: 8px 0 0">乗り換え案内、ネットでの検索、長い文章を作ることはできません。</p></div>
+<div class="card"><h3 class="h3">Q. 「AIのキー」って何ですか？お金はかかりますか？</h3><p class="p" style="margin: 0">チャーコと話すために使う、Googleの無料のAI（Gemini）の鍵です。Googleアカウントがあれば無料で取れます。支払いの設定をしない限り、料金はかかりません。無料のキーだと、送った内容が Google のサービス改善に使われ、人が読むこともあります。大事な会議や個人の情報は送らないでね。</p><p class="p" style="margin: 8px 0 0">有料（支払い設定ずみ）のキーを入れると、話した分だけGoogleから料金がかかることがあります。無料のキーを使ってください。</p></div>
 <div class="card"><h3 class="h3">Q. AIのキーの取り方と入れ方は？</h3><p class="li">1. はじめてアプリを開くと、セットアップの「AIのキー」の画面が出ます。</p><p class="li">2. 「キーを作るページを開く」から Google のページを開き、キーを作ってコピーします。</p><p class="li">はじめて開くと「ご利用の目的を教えてください」と聞かれることがあります。どれか1つ選んで（例：『Gemini と話そう』）、次へ進んでね</p><p class="li">3. アプリに戻ると「コピーしたキーを貼り付ける？」と出るので、「貼り付ける」を押します。</p><p class="li">4. 「テスト」を押して、チャーコが返事をしたら完了です。</p><p class="muted">あとから入れ直す時は、ホーム右上の歯車（設定）→「セットアップ」→「AIのキー」から。キーは、ほかの人に教えないでください。</p></div>
 <div class="card"><h3 class="h3">Q. チャーコ新聞・チャーコNEWS を使うには？</h3><p class="li">チャーコ新聞・チャーコNEWS は、設定の「ニュースの配信元」に足したニュースサイトの RSS から作ります。はじめは入っていないので、まず配信元を足してね。</p><p class="li">① 読みたいニュースサイトを、スマホのブラウザで開く</p><p class="li">② ページの下のほうなどにある「RSS」や「feed」と書いてあるリンクを長押しして、「リンクをコピー」を押す</p><p class="li">③ 設定の「ニュースの配信元」で「＋ 配信元を足す」を押して、コピーした URL を貼る</p><p class="li">URL には「rss」「.xml」「feed」が入っていることが多いです。https で始まる URL だけ使えます。</p><p class="li" style="margin: 0">使う前に、配信元の利用規約を確かめてね。</p></div>
 <div class="card"><h3 class="h3">Q. スマホを買いかえたら？</h3><p class="li">・980円の解放は、同じ Google アカウントなら、設定の「購入を復元する」で、また使えるようになります。</p><p class="li">・買い物・やること、大冒険の記録は、スマホの Google バックアップがオンなら移ります。</p><p class="li">・AIのキーは、安全のためバックアップしていません。新しいスマホで入れ直してください。</p><p class="li" style="margin: 0">・メモとチャーコの記憶は、今は新しいスマホに読み込めません。</p></div>
 <div class="card"><h3 class="h3">Q. 返金はできますか？</h3><p class="p" style="margin: 0">Google Playの返金のルールにしたがいます。</p></div>
-<div class="card"><h3 class="h3">Q. YouTubeのチャーコと同じチャーコですか？</h3><p class="p" style="margin: 0">はい。YouTube「チャーコプロジェクト」の語り手のチャーコです。</p></div>
+<div class="card"><h3 class="h3">Q. ホーム画面に置けるウィジェットはありますか？</h3><p class="p" style="margin: 0">はい。スマホのホーム画面を長押し →「ウィジェット」から、「チャーコ」（アプリのボタン）と「天気」を置けます。色はアプリの「画面の色」と同じです。</p><p class="p" style="margin: 8px 0 0">「▸」を押すと、チャーコは次のページ、天気は次の地点に切り替わります（980円で解放すると使えます。無料の時は、1ページ目と1つめの地点だけ）。</p></div>
+<div class="card"><h3 class="h3">Q. YouTubeのチャーコと同じチャーコですか？</h3><p class="p" style="margin: 0">はい。YouTube「チャーコプロジェクト」の語り手のチャーコです。</p><p class="p" style="margin: 8px 0 0">アプリの「チャーコの動画」から、本編とショートを見られます。</p></div>
 </div>
 </section>
 
