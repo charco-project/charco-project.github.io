@@ -36,10 +36,10 @@ a{color:#7dff9a}a:hover{color:#b8ffc8}
 .tile span{color:#e6f2ea;font-size:14px;line-height:1.6}
 .cat{font-family:'M PLUS Rounded 1c',sans-serif;font-weight:500;color:#a9bdb0;font-size:16px;margin:28px 0 10px}
 .big{font-family:'M PLUS Rounded 1c',sans-serif;font-weight:500;color:#7dff9a;font-size:clamp(48px,10vw,72px);line-height:1;margin:0}
-.stat{background:#0d140f;border:1px solid #1f3a24;border-radius:14px;padding:20px 16px;text-align:center;text-decoration:none;display:block}
-.stat .n{font-family:'M PLUS Rounded 1c',sans-serif;font-weight:500;font-size:clamp(30px,6vw,40px);line-height:1.1;margin:0 0 6px}
-.stat .t{color:#e6f2ea;font-size:16px;font-weight:700;margin:0 0 2px}
-.stat .s{color:#a9bdb0;font-size:13px;margin:0}
+.stat{background:#0d140f;border:1px solid #1f3a24;border-radius:14px;padding:20px 12px;text-align:center;text-decoration:none;display:block;container-type:inline-size}
+.stat .n{font-family:'M PLUS Rounded 1c',sans-serif;font-weight:500;font-size:clamp(22px,18cqi,40px);line-height:1.1;margin:0 0 6px;white-space:nowrap}
+.stat .t{color:#e6f2ea;font-size:clamp(12px,8.6cqi,16px);font-weight:700;margin:0 0 2px;white-space:nowrap}
+.stat .s{color:#a9bdb0;font-size:clamp(10px,7cqi,13px);margin:0;white-space:nowrap}
 .back{display:inline-flex;align-items:center;min-height:44px;color:#a9bdb0;font-size:14px;text-decoration:none;margin-top:20px}
 .back:hover{color:#7dff9a}
 @media (min-width:768px){.g75{width:75%;margin-left:auto;margin-right:auto}}
@@ -87,12 +87,12 @@ a{color:#7dff9a}a:hover{color:#b8ffc8}
 <p style="font-family: 'M PLUS Rounded 1c', sans-serif; color: #7dff9a; font-size: clamp(18px, 4.8vw, 24px); font-weight: 500; margin: 0 0 4px; word-break: keep-all">スマホだけでも楽しめる。<br>スマートグラス<wbr><span style="white-space: nowrap">『SABERA』があれば、</span><br>チャーコをもっと身近に。</p>
 <p class="p" style="margin: 0">スマートグラスにも、スマホだけにも対応。</p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 32px; text-align: center">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 12px; margin-top: 32px; text-align: center">
 <a class="stat" href="#f-adv" style="border-color: #4a3f1c"><p class="n" style="color: #f2cf6b">39種類</p><p class="t">冒険のエンディング</p><p class="s">選択で変わる物語</p></a>
 <a class="stat" href="#f-astro" style="border-color: #3a2f5c"><p class="n" style="color: #c4b0ff">5つの運勢</p><p class="t">本物の天体位置から</p><p class="s">毎日の星読み</p></a>
 <a class="stat" href="#f-bosai" style="border-color: #5a3f14"><p class="n" style="color: #ffb54d">ずっと無料</p><p class="t">防災の知らせ</p><p class="s">気象庁の情報を活用</p></a>
 <a class="stat" href="#f-phone" style="border-color: #1f3a24"><p class="n" style="color: #7dff9a">グラス不要</p><p class="t">スマホだけでも楽しめる</p><p class="s">SABERAにも対応</p></a>
-<a class="stat" href="#f-widget" style="border-color: #1d4a3a"><p class="n" style="color: #7dffd8; font-size: clamp(22px, 4.6vw, 30px); line-height: 1.3">ホーム画面に<br>チャーコ</p><p class="t">アプリを開かなくても</p><p class="s">ボタンと天気のウィジェット</p></a>
+<a class="stat" href="#f-widget" style="border-color: #1d4a3a"><p class="n" style="color: #7dffd8; font-size: clamp(18px, 15cqi, 30px); line-height: 1.3">ホーム画面に<br>チャーコ</p><p class="t">アプリを開かなくても</p><p class="s">ボタンと天気のウィジェット</p></a>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 28px">
 <a class="tag both" href="#f-weather" style="font-size: 15px; padding: 8px 16px; text-decoration: none">天気</a>
@@ -138,7 +138,7 @@ a{color:#7dff9a}a:hover{color:#b8ffc8}
 <div style="flex: 999 1 420px; min-width: 0">
 <span class="tag both">スマホで</span><span class="tag free">置くのは無料</span>
 <h2 class="h2" style="color: #7dffd8; margin-top: 6px">アプリを開かなくても、<br>ホーム画面にチャーコ。</h2>
-<p class="p">スマホのホーム画面に、「チャーコ」（ボタン）と「チャーコの天気」を置けます。朝いちばんに天気を見て、思いついたらすぐメモ。アプリを探して開く手間が、なくなります。</p>
+<p class="p">スマホのホーム画面にウィジェット機能で、「チャーコ」（ボタン）と「チャーコの天気」を置けます。朝いちばんに天気を見て、思いついたらすぐメモ。アプリを探して開く手間が、なくなります。</p>
 <div style="display: grid; gap: 12px; margin: 6px 0 16px">
 <div style="background: #0a1a14; border: 1px solid #1d4a3a; border-radius: 12px; padding: 14px 16px"><h3 class="h3" style="color: #7dffd8; font-size: 18px">押したら、すぐ開く</h3><p class="p" style="margin: 0; font-size: 16px">録音、メモ、買い物、天気、防災…。アプリのホームと同じ順番のボタンを押すと、その機能がすぐ開きます。1ページに8個。「▸」で次のページへ。アプリで並べ替えると、ウィジェットもすぐ同じ順番に。</p></div>
 <div style="background: #0a1a14; border: 1px solid #1d4a3a; border-radius: 12px; padding: 14px 16px"><h3 class="h3" style="color: #7dffd8; font-size: 18px">「▸」で切り替える天気</h3><p class="p" style="margin: 0; font-size: 16px">自宅のまわり、勤務先、お出かけ先。地点名の「▸」を押すたびに、次の地点の週間天気に切り替わります。最高気温はオレンジ、最低気温は水色。今日の服装のひとことも。</p></div>
