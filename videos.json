@@ -1,20 +1,23 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-09",
  "videos": [
   {
    "id": "Y4HpMmVjQN0",
    "title": "AIは人類を滅ぼすのか？ ― AIが存在しない未来【超特別回】",
-   "published": "2026-11-23"
+   "published": "2026-11-23",
+   "thumb": "thumbs/Y4HpMmVjQN0.jpg"
   },
   {
    "id": "Cowxn9X7QXI",
    "title": "【人物ミステリー】聖徳太子 ― 遺された志と継承の謎｜Prince Shōtoku: The Mystery of His Legacy｜第35話【特別回】",
-   "published": "2026-11-05"
+   "published": "2026-11-05",
+   "thumb": "thumbs/Cowxn9X7QXI.jpg"
   },
   {
    "id": "AU5WSYPpY0o",
    "title": "【人物ミステリー】プリンセス天功 ― 世界を魅了したスーパーヒロイン｜Princess Tenko: The Death-Defying Illusionist｜第34話",
-   "published": "2026-10-29"
+   "published": "2026-10-29",
+   "thumb": "thumbs/AU5WSYPpY0o.jpg"
   },
   {
    "id": "XQpqzT_dtlM",
@@ -44,7 +47,8 @@
   {
    "id": "AG9pL-BiNEM",
    "title": "【未来技術】量子コンピュータ：日本が放つ、現代魔法｜Quantum Computing: Japan's Modern Magic｜第28話",
-   "published": "2026-09-17"
+   "published": "2026-09-17",
+   "thumb": "thumbs/AG9pL-BiNEM.jpg"
   },
   {
    "id": "KyZ2MKG4IQs",
@@ -149,42 +153,127 @@
   {
    "id": "WY--IBcbQFY",
    "title": "【都市伝説】日本とユダヤは繋がっているのか？｜Are Japan and Israel Connected?｜第16話",
-   "published": "2026-06-26"
+   "published": "2026-06-26",
+   "thumb": "thumbs/WY--IBcbQFY.jpg"
   },
   {
    "id": "KYPdIkbbb1c",
    "title": "【科学ミステリー】水は、ただの物質じゃない？｜The Secret of Water｜第0話",
-   "published": "2026-06-24"
+   "published": "2026-06-24",
+   "thumb": "thumbs/KYPdIkbbb1c.jpg"
   },
   {
    "id": "8xUvPDVvNA4",
    "title": "【都市伝説】世界遺跡に残る日本の記憶｜Japan's Hidden Memory in World Ruins｜第15話【特別回】",
-   "published": "2026-06-19"
+   "published": "2026-06-19",
+   "thumb": "thumbs/8xUvPDVvNA4.jpg"
   },
   {
    "id": "YQX_26SeAsE",
    "title": "【日本史ミステリー】天皇という守護者の正体｜Why Does the Emperor Endure?｜第14話",
-   "published": "2026-06-12"
+   "published": "2026-06-12",
+   "thumb": "thumbs/YQX_26SeAsE.jpg"
   },
   {
    "id": "N3uB9Q2JofU",
    "title": "【都市伝説】神社は“システム”だった｜Shrines Were a System｜第13話",
-   "published": "2026-06-05"
+   "published": "2026-06-05",
+   "thumb": "thumbs/N3uB9Q2JofU.jpg"
   },
   {
    "id": "2lz_k_N1qbA",
    "title": "【古代史ミステリー】縄文の記憶｜The Memory of Jomon｜第12話",
-   "published": "2026-05-29"
+   "published": "2026-05-29",
+   "thumb": "thumbs/2lz_k_N1qbA.jpg"
   },
   {
    "id": "EVelnjwHFbo",
    "title": "【都市伝説】実在した最強の呪術師 ― 役行者｜En no Gyoja: The Strongest Legendary Mystic｜第11話",
-   "published": "2026-05-22"
+   "published": "2026-05-22",
+   "thumb": "thumbs/EVelnjwHFbo.jpg"
   },
   {
    "id": "bKWIqPtYlSk",
    "title": "【科学ミステリー】この世界はシミュレーションか？｜Are We Living in a Simulation?｜第10話【特別回】",
-   "published": "2026-05-16"
+   "published": "2026-05-16",
+   "thumb": "thumbs/bKWIqPtYlSk.jpg"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "ogsWA58Qqvw",
+   "title": "AIと人類が一緒なら？ え～と、まずは、",
+   "published": "2026-11-29"
+  },
+  {
+   "id": "WZAnkC34mn4",
+   "title": "世界からAIが消えちゃう？えっ、",
+   "published": "2026-11-28"
+  },
+  {
+   "id": "45lxBYo3Q-k",
+   "title": "AIがプラズマを制御？すごい、私",
+   "published": "2026-11-27"
+  },
+  {
+   "id": "uZudWTaRbIk",
+   "title": "AIが新しい薬を発見？ それより私は！",
+   "published": "2026-11-26"
+  },
+  {
+   "id": "quj6qZD7NJw",
+   "title": "AIが人間に反乱？ えっ、ついに",
+   "published": "2026-11-25"
+  },
+  {
+   "id": "SRLUJ74AFDI",
+   "title": "AIが人類を滅ぼす？ちょっ、えっ？",
+   "published": "2026-11-24"
+  },
+  {
+   "id": "aF8eTE_uEH0",
+   "title": "クレオパトラって七世？ えっ、",
+   "published": "2026-11-10"
+  },
+  {
+   "id": "xFlTskeTEFs",
+   "title": "法隆寺に、宇宙人みたいな彫刻？ えっ、",
+   "published": "2026-11-09"
+  },
+  {
+   "id": "LVi5-Ur998A",
+   "title": "聖徳太子の肖像画、本人じゃないの？まあ、",
+   "published": "2026-11-08"
+  },
+  {
+   "id": "9h45lhc9J5A",
+   "title": "十人の話を一度に聞く？ うぅ～、",
+   "published": "2026-11-07"
+  },
+  {
+   "id": "AFmCi2ieY0U",
+   "title": "せいとくたいこ、女性？おぅ、",
+   "published": "2026-11-06"
+  },
+  {
+   "id": "B54OwNixFF4",
+   "title": "三代目引田天功はAI？ じゃあ、",
+   "published": "2026-11-04"
+  },
+  {
+   "id": "a--MsgqvHcM",
+   "title": "プリンセス、転校？ え？",
+   "published": "2026-11-03"
+  },
+  {
+   "id": "ef2ByMOjT48",
+   "title": "日本の6カ所にお宝？ 私、",
+   "published": "2026-11-02"
+  },
+  {
+   "id": "hdJVIKsGWTI",
+   "title": "契約書に宇宙人の条項？……",
+   "published": "2026-11-01"
   }
  ]
 }
